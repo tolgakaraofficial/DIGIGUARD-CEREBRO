@@ -10,10 +10,13 @@ Licensor hereby grants You a worldwide, non-exclusive, non-transferable, royalty
 2. Commercial Use:
 "Commercial Use" means any use that is primarily intended for or directed toward commercial advantage, monetary compensation, or offering the Licensed Work (or a modified/hosted version of it) as a commercial product or service.
 
-3. Change Date:
-The Licensed Work will automatically become available under the Change License on 2030-12-04.
+3. Sublayer & Forward-Attached Data Scope (Rolling Inclusion):
+All sublayers, child modules, engines, documentation, visual assets, constitutional charters, and any other data or artifacts added, committed, or attached to this repository or its associated sublayers on or after 2026-12-04 are automatically governed by and subject to all terms, restrictions, and provisions of this License without requiring a separate license notice for each individual file or commit.
 
-4. Change License:
+4. Change Date:
+The Licensed Work (including all sublayers and covered data under Section 3) will automatically become available under the Change License on 2030-12-04.
+
+5. Change License:
 The Change License is the GNU Affero General Public License v3.0 (AGPL-3.0).
 
 Licensor: Tolga Kara / Karprime Technology
