@@ -184,3 +184,10 @@ Karprime Technology Inc. is the institutional home of the DigiGuard & Cerebro Pr
 | 📝 Medium | https://medium.com/@tolgakaraofficiall |
 | 🎥 YouTube | https://www.youtube.com/@karprimetechnology |
 | 📄 GitHub README | https://github.com/tolgakaraofficial/DigiGuard/blob/main/README.md |
+
+## License & Commercial Use
+
+This repository is licensed under the **Business Source License 1.1 (BSL 1.1)** until **December 4, 2030**, after which it automatically transitions to **AGPL-3.0**.
+
+* **Education, Research & Non-Commercial Use:** Permitted under BSL 1.1.
+* **Commercial Use & Enterprise Deployment:** Requires explicit permission or a commercial agreement with **Tolga Kara / Karprime Technology**.
